@@ -14,6 +14,9 @@ import EmployeeData from "@/pages/employee-data";
 import JelaReporterData from "@/pages/jela-reporter-data";
 import Rankings from "@/pages/rankings";
 import Admin from "@/pages/admin";
+import ComplaintBox from "@/pages/complaint-box";
+import RequisitionSheet from "@/pages/requisition-sheet";
+import ExpenseSheet from "@/pages/expense-sheet";
 
 function ProtectedRoute({ 
   component: Component, 
@@ -65,6 +68,15 @@ function Router() {
       </Route>
       <Route path="/admin">
         {() => <ProtectedRoute component={Admin} requiredRole="admin" />}
+      </Route>
+      <Route path="/complaint-box">
+        {() => <ProtectedRoute component={ComplaintBox} />}
+      </Route>
+      <Route path="/requisition-sheet">
+        {() => <ProtectedRoute component={RequisitionSheet} requiredRole="admin" />}
+      </Route>
+      <Route path="/expense-sheet">
+        {() => <ProtectedRoute component={ExpenseSheet} requiredRole="admin" />}
       </Route>
     </Switch>
   );

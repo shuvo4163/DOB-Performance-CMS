@@ -31,13 +31,16 @@ export default function DashboardHeader() {
   const allTabs = [
     { path: "/", label: "Dashboard", requiredRole: null, feature: null },
     { path: "/voice-artist", label: "Voice Artist", requiredRole: null, feature: "voiceArtist" },
-    { path: "/attendance", label: "Daily Attendance", requiredRole: null, feature: "attendance" },
+    { path: "/attendance", label: "Attendance", requiredRole: null, feature: "attendance" },
     { path: "/work-flow", label: "Work Flow", requiredRole: null, feature: "workFlow" },
-    { path: "/video-upload-time", label: "Video Upload Time", requiredRole: null, feature: "videoUploadTime" },
+    { path: "/video-upload-time", label: "Video Upload", requiredRole: null, feature: "videoUploadTime" },
+    { path: "/complaint-box", label: "Complaint Box", requiredRole: null, feature: null },
+    { path: "/requisition-sheet", label: "Requisition", requiredRole: "admin", feature: null },
+    { path: "/expense-sheet", label: "Expense", requiredRole: "admin", feature: null },
     { path: "/employee-data", label: "Employee Data", requiredRole: "admin", feature: null },
-    { path: "/jela-reporter-data", label: "Jela Reporter Data", requiredRole: "admin", feature: null },
-    { path: "/rankings", label: "Monthly Rankings", requiredRole: "admin", feature: null },
-    { path: "/admin", label: "Admin Settings", requiredRole: "admin", feature: null },
+    { path: "/jela-reporter-data", label: "Jela Reporter", requiredRole: "admin", feature: null },
+    { path: "/rankings", label: "Rankings", requiredRole: "admin", feature: null },
+    { path: "/admin", label: "Admin", requiredRole: "admin", feature: null },
   ];
 
   const tabs = allTabs.filter((tab) => {

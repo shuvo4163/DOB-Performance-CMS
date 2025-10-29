@@ -1,0 +1,89 @@
+Rebuild and improve the entire webapp UI/UX so that every section looks same, modern, professional, and 100% responsive.
+All modules (Attendance, Workflow, Admin Settings, Complaint Box, Requisition Sheet, Expense Sheet) must match the same design system and layout.
+
+1. Daily Attendance Update:
+
+Add proper late, leave, and absent tracking system.
+
+If office shift starts at 8:00 AM and someone comes at 8:30 AM, the system must auto-mark them as “Late.”
+
+Allow admin or HR to manually adjust (e.g., set 8 AM if someone had valid reason).
+
+Pull all data from Employee Database automatically.
+
+Add summary/report section (total present, late, leave, absent, hours worked, etc.).
+
+Include printable and exportable report options.
+
+Keep same UI theme and smooth responsive layout.
+
+2. Work Flow Section:
+
+Fully redesign the UI/UX — make it visually attractive, grid-based, and webapp-like.
+
+Keep the “Notes” section but add a new field “For” (to assign notes to specific people).
+
+Ensure transitions and layouts are smooth and responsive.
+
+3. Admin Settings Page:
+
+Rebuild the page with perfect alignment and clean layout.
+
+Add a new “Super Moderator” creation option.
+
+Admin decides what Super Moderator can view, add, edit, or delete (permission toggles).
+
+Keep overall UI same as dashboard design system.
+
+4. Add Three New Pages:
+
+A. Complaint Box:
+
+Any user or moderator can write a problem or request.
+
+Admin can view and reply to all complaints.
+
+Once a complaint is submitted, only admin can edit, hide, or remove it.
+
+Keep clean chat-style interface for easy reading and replies.
+
+B. Requisition Sheet (2025):
+
+Add a professional table layout with columns:
+SL, Department, Item Description, Justification, QTY, Unit(৳), Price(৳), Remarks.
+
+Automatically calculate total at the bottom.
+
+Add print and export (PDF, Excel) options.
+
+Example entries (as provided in description) must load properly.
+
+Modern UI with professional spacing and consistent theme.
+
+C. Expense Sheet:
+
+Create a new page titled: Daily Our Bangladesh – Expense Month of April 2025.
+
+Columns: SL, Details, Taka.
+
+Automatically calculate total at the end.
+
+Show “Total”, “Paid”, and “Due” clearly with bold summary.
+
+Include date at bottom (“Date: 30/04/2025”).
+
+Make printable and exportable with consistent style.
+
+5. General UI/UX Requirements:
+
+Keep same layout across all modules.
+
+Use soft shadows, rounded corners, proper padding/margin.
+
+Typography consistent across all pages.
+
+Fully responsive (desktop, tablet, mobile).
+
+Smooth animations and minimal transitions.
+
+Dashboard theme must look like a clean professional SaaS webapp.
