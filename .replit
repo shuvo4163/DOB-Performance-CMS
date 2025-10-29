@@ -36,3 +36,8 @@ externalPort = 80
 [[ports]]
 localPort = 39093
 externalPort = 3000
+
+[deployment]
+deploymentTarget = "autoscale"
+run = ["tsx", "server/index.ts"]
+build = ["npm", "run", "build"]
